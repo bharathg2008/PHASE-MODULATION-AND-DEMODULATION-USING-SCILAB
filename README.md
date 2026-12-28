@@ -77,10 +77,30 @@ Execute the code.
 Debug errors if any and re-run.
 Observe the generated waveforms.
 
-MODEL GRAPHS
+# MODEL GRAPHS
 
-TABULATIONS
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/bc9f68cb-25f2-4098-bea9-5fb806fc54f0" />
 
-CALCULATIONS
 
-RESULT
+# TABULATIONS
+
+<img width="852" height="1406" alt="WhatsApp Image 2026-12-28 at 11 42 42 PM" src="https://github.com/user-attachments/assets/3bc4d9ef-8fea-42f6-a4f0-0a781a29e35f" />
+
+
+# CALCULATIONS
+
+<img width="1050" height="1600" alt="WhatsApp Image 2026-12-28 at 11 42 50 PM" src="https://github.com/user-attachments/assets/572832e1-0321-4944-ac08-b8d7a5deadcc" />
+
+<img width="799" height="1600" alt="WhatsApp Image 2026-12-28 at 11 43 04 PM" src="https://github.com/user-attachments/assets/f3aac8c2-c113-4bcf-ab0a-85516d21f27d" />
+
+# MARK SPLIT UP
+
+<img width="1600" height="970" alt="WhatsApp Image 2026-12-28 at 11 43 17 PM" src="https://github.com/user-attachments/assets/5c61f758-d1ef-4e0f-a9c3-636c5859dcc3" />
+
+
+
+# RESULT
+
+<img width="1600" height="651" alt="WhatsApp Image 2026-12-28 at 11 43 30 PM" src="https://github.com/user-attachments/assets/242c1238-67d0-4510-ba29-3a45e7bd0e74" />
+
+
