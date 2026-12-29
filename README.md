@@ -79,28 +79,22 @@ Observe the generated waveforms.
 
 # MODEL GRAPHS
 
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/bc9f68cb-25f2-4098-bea9-5fb806fc54f0" />
-
+<img width="1792" height="2560" alt="WhatsApp Image 2026-12-29 at 5 58 47 PM" src="https://github.com/user-attachments/assets/3b9e6207-406f-4c88-a04d-3505418a6592" />
 
 # TABULATIONS
 
-<img width="852" height="1406" alt="WhatsApp Image 2026-12-28 at 11 42 42 PM" src="https://github.com/user-attachments/assets/3bc4d9ef-8fea-42f6-a4f0-0a781a29e35f" />
+<img width="1577" height="2560" alt="WhatsApp Image 2026-12-29 at 5 57 23 PM" src="https://github.com/user-attachments/assets/4aaed48e-c818-4fa6-98b8-c1bd7a553379" />
+
 
 
 # CALCULATIONS
 
-<img width="1050" height="1600" alt="WhatsApp Image 2026-12-28 at 11 42 50 PM" src="https://github.com/user-attachments/assets/572832e1-0321-4944-ac08-b8d7a5deadcc" />
-
-<img width="799" height="1600" alt="WhatsApp Image 2026-12-28 at 11 43 04 PM" src="https://github.com/user-attachments/assets/f3aac8c2-c113-4bcf-ab0a-85516d21f27d" />
-
-# MARK SPLIT UP
-
-<img width="1600" height="970" alt="WhatsApp Image 2026-12-28 at 11 43 17 PM" src="https://github.com/user-attachments/assets/5c61f758-d1ef-4e0f-a9c3-636c5859dcc3" />
-
+<img width="1440" height="2560" alt="image" src="https://github.com/user-attachments/assets/e8db5c58-11a9-4e14-9b16-7f6a64eaac28" />
+<img width="1483" height="2560" alt="WhatsApp Image 2026-12-29 at 5 58 11 PM" src="https://github.com/user-attachments/assets/00c148d0-8af7-420e-b8b8-59dfde75ac10" />
 
 
 # RESULT
 
-<img width="1600" height="651" alt="WhatsApp Image 2026-12-28 at 11 43 30 PM" src="https://github.com/user-attachments/assets/242c1238-67d0-4510-ba29-3a45e7bd0e74" />
+<img width="1689" height="2560" alt="WhatsApp Image 2026-12-29 at 5 59 16 PM" src="https://github.com/user-attachments/assets/3a306b12-7793-4b31-9754-8be7828ac07d" />
 
 
