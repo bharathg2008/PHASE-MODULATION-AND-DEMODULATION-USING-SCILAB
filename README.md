@@ -78,23 +78,22 @@ Debug errors if any and re-run.
 Observe the generated waveforms.
 
 # MODEL GRAPHS
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/00a3bafc-d904-4210-86ed-4124c28e5994" />
 
-<img width="1792" height="2560" alt="WhatsApp Image 2026-12-29 at 5 58 47 PM" src="https://github.com/user-attachments/assets/3b9e6207-406f-4c88-a04d-3505418a6592" />
 
 # TABULATIONS
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/75866443-7a47-4dd3-b254-305b7b970bc1" />
 
-<img width="1577" height="2560" alt="WhatsApp Image 2026-12-29 at 5 57 23 PM" src="https://github.com/user-attachments/assets/4aaed48e-c818-4fa6-98b8-c1bd7a553379" />
 
 
 
 # CALCULATIONS
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/5f5dcfb6-0216-4970-b5b8-8162919f3f87" />
 
-<img width="1440" height="2560" alt="image" src="https://github.com/user-attachments/assets/e8db5c58-11a9-4e14-9b16-7f6a64eaac28" />
-<img width="1483" height="2560" alt="WhatsApp Image 2026-12-29 at 5 58 11 PM" src="https://github.com/user-attachments/assets/00c148d0-8af7-420e-b8b8-59dfde75ac10" />
 
 
 # RESULT
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/0d3f0088-584b-4227-8307-0dfeef13869b" />
 
-<img width="1689" height="2560" alt="WhatsApp Image 2026-12-29 at 5 59 16 PM" src="https://github.com/user-attachments/assets/3a306b12-7793-4b31-9754-8be7828ac07d" />
 
 
